@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>משחק בלונים מדהים</title>
+    <link rel="stylesheet" href="script.css">
+</head>
+<body>
+    <div class="game-container">
+        <!-- רקע המשחק -->
+        <div class="game-background"></div>
+        
+        <!-- ממשק המשחק -->
+        <div class="game-header">
+            <div class="score-container">
+                <h1>משחק בלונים</h1>
+                <div class="score-box">
+                    <span class="score-label">ניקוד:</span>
+                    <span class="score" id="score">0</span>
+                </div>
+                <div class="combo-box">
+                    <span class="combo-label">קומבו:</span>
+                    <span class="combo" id="combo">0</span>
+                </div>
+            </div>
+            <button class="restart-btn" onclick="restartGame()">משחק חדש</button>
+        </div>
+
+        <!-- אזור המשחק -->
+        <div class="balloons-area" id="balloonsArea"></div>
+
+        <!-- הודעות -->
+        <div class="game-message" id="gameMessage"></div>
+    </div>
+
+    <script src="code.js"></script>
+</body>
+</html>
